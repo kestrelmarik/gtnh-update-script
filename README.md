@@ -7,5 +7,5 @@ Simple bash script to automatically update a GTNH server instance with the lates
 
 ***!*** Please review the script fully before using it, ensure you understand what it's doing and that it is compatible with your server's directory structure.
 
-***!*** Uses `sudo chown` to give ownership of newly server files to the user.
+***!*** Uses `sudo chown` to give ownership of new server files to the user.
 
